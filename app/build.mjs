@@ -1,0 +1,11 @@
+import * as esbuild from 'esbuild';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+await fs.rm('dist',{recursive:true,force:true});
+await fs.mkdir('dist/assets/images',{recursive:true});
+await fs.mkdir('dist/assets/audio',{recursive:true});
+await esbuild.build({entryPoints:['index.tsx'],bundle:true,minify:true,sourcemap:false,format:'iife',target:['es2020'],outfile:'dist/assets/app.js',define:{'process.env.NODE_ENV':'"production"'}});
+for (const f of await fs.readdir('public-assets/images')) await fs.copyFile(path.join('public-assets/images',f),path.join('dist/assets/images',f));
+await fs.copyFile('assets/audio/bgm_cozy.mp3','dist/assets/audio/bgm_cozy.mp3');
+await fs.copyFile('index.html','dist/index.html');
+console.log('built dist');

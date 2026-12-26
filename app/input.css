@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@source "./App.tsx";
+@source "./components/**/*.tsx";
+@source "./utils/**/*.tsx";

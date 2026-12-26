@@ -1,0 +1,73 @@
+{
+  "schema": [
+    {
+      "name": "moderatePoints",
+      "type": "number",
+      "label": "Moderate Choice Points",
+      "default": 20,
+      "min": 10,
+      "max": 25,
+      "step": 1
+    },
+    {
+      "name": "calculatingDurationMs",
+      "type": "number",
+      "label": "Result Transition (ms)",
+      "default": 1200,
+      "min": 400,
+      "max": 2500,
+      "step": 100
+    },
+    {
+      "name": "countUpDurationMs",
+      "type": "number",
+      "label": "Score Count-Up (ms)",
+      "default": 1100,
+      "min": 400,
+      "max": 2200,
+      "step": 100
+    },
+    {
+      "name": "enableConfetti",
+      "type": "boolean",
+      "label": "Celebration Confetti",
+      "default": true
+    },
+    {
+      "name": "confettiCount",
+      "type": "number",
+      "label": "Confetti Particle Count",
+      "default": 56,
+      "min": 16,
+      "max": 120,
+      "step": 8
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "step": 0.02
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.6,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "moderatePoints": 20,
+    "calculatingDurationMs": 1200,
+    "countUpDurationMs": 1100,
+    "enableConfetti": true,
+    "confettiCount": 56,
+    "defaultMusicVolume": 0.22,
+    "defaultSfxVolume": 0.6
+  }
+}

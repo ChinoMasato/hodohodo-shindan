@@ -1,0 +1,6 @@
+app/node_modules/
+source/
+app/assets/images/balance_mascot.png
+app/assets/images/balance_scale.png
+app/assets/images/harmony_medal.png
+*.zip
